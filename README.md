@@ -21,7 +21,7 @@ A peer-to-peer platform where owners list physical items for rent, renters pay a
 
 ### Key Features
 
-- **Escrow pattern** — deposit + rental fee held by the contract until return is confirmed
+- **Escrow pattern** — deposit + rental fee held by the contract until return is to be confirmed
 - **48-hour confirmation window** — if owner doesn't confirm, auto-refund triggers
 - **Dispute mechanism** — either party can escalate; arbitrator resolves
 - **ReentrancyGuard** — on rentItem, confirmReturn, resolveDispute, triggerAutoRefund
