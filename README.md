@@ -8,7 +8,7 @@
 
 | Name | Roll Number |
 |------|-------------|
-| Bothumanchi Praneeth | 240008009 |
+| Bothumanchi Praneeth | 240008009  |
 | Mahidhar | 240001030 |
 | Ashok | 240001050 |
 | Shiv Pratap | 240001069 |
